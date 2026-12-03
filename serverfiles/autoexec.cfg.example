@@ -1,0 +1,6 @@
+sv_name "My ARM64 DDNet Server"
+sv_port 8303
+sv_rcon_password "ChangeMeBeforeFirstStart"
+sv_map "Tutorial"
+sv_register 1
+sv_max_clients 16

@@ -1,0 +1,13 @@
+# Native ARM64 build on the host (no GHCR pull).
+
+services:
+  ddnet:
+    build: .
+    platform: linux/arm64
+    container_name: ddnet-server
+    restart: unless-stopped
+    ports:
+      - "8303:8303/udp"
+    volumes:
+      - ./serverfiles/autoexec.cfg:/serverdata/autoexec.cfg:ro
+      - ./serverfiles/maps:/opt/ddnet/data/maps
