@@ -53,7 +53,7 @@ docker ps -a   # confirm ddnet-server is gone
 docker compose -f docker-compose.build.yml up -d --build
 ```
 
-First build compiles DDNet on your Ampere CPU (~2 minutes).
+First build compiles DDNet on your Ampere CPU (several minutes in CI; ~2–5 min on a strong Ampere core). DDNet requires **Rust** and **libpng** even for server-only builds.
 
 ## CI
 
