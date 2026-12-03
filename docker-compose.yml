@@ -7,5 +7,7 @@ services:
     ports:
       - "8303:8303/udp"
     volumes:
-      - ./serverfiles/autoexec.cfg:/serverdata/autoexec.cfg:ro
-      - ./serverfiles/maps:/opt/ddnet/data/maps
+      # DDNet's stock autoexec ends with: exec myServerconfig.cfg
+      - ./serverfiles/myServerconfig.cfg:/serverdata/myServerconfig.cfg:ro
+      # Only mount maps if you add custom .map files here (empty dir hides bundled maps).
+      # - ./serverfiles/maps:/opt/ddnet/data/maps

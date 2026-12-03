@@ -9,5 +9,5 @@ services:
     ports:
       - "8303:8303/udp"
     volumes:
-      - ./serverfiles/autoexec.cfg:/serverdata/autoexec.cfg:ro
-      - ./serverfiles/maps:/opt/ddnet/data/maps
+      - ./serverfiles/myServerconfig.cfg:/serverdata/myServerconfig.cfg:ro
+      # - ./serverfiles/maps:/opt/ddnet/data/maps
